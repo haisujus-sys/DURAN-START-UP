@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farm App</title>
+
+    <style>
+        body { font-family: Arial; padding: 20px; }
+
+        #dashboard {
+            display: none;
+            padding: 20px;
+            background: #111;
+            color: white;
+            border-radius: 10px;
+        }
+
+        input, button {
+            margin: 5px;
+            padding: 10px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        img {
+            display: block;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- AUTH -->
+<div id="authSection">
+    <h2>Login / Register</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+    <h2 id="welcome"></h2>
+    <button onclick="logout()">Logout</button>
+
+    <hr>
+
+    <h3>Add Product</h3>
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="text" id="price" placeholder="Price">
+    <input type="file" id="productImage">
+    <button onclick="addProduct()">Add Product</button>
+
+    <ul id="productList"></ul>
+
+    <hr>
+
+    <h3>Chatbot</h3>
+    <input type="text" id="chatInput" placeholder="Ask something">
+    <button onclick="chat()">Ask</button>
+
+    <p id="chatOutput"></p>
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
